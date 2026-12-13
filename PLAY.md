@@ -80,7 +80,7 @@ The launcher shows both versions. The update button is green and reads **Up to D
 
 ## Install details
 
-This package includes John Sword Coop **v0.9.37** for Half Sword Steam build **26820056**. The launcher displays the installed version and Steam build. If a Steam update makes your mod incompatible, use a mod release targeting the new build.
+This package includes John Sword Coop **v0.9.38** for Half Sword Steam build **26820056**. The launcher displays the installed version and Steam build. If a Steam update makes your mod incompatible, use a mod release targeting the new build.
 
 To return to standard Half Sword, close the game, click **Remove mod**, and launch from Steam. Existing HSMMod settings are kept for later installs.
 
