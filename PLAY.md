@@ -6,6 +6,12 @@
 
 Steam relay connections require no port forwarding. The lobby rejects a different John Sword Coop release, including through a Steam invite. The mismatch message tells you when your version or the host's version is older.
 
+## Steam game versions
+
+If the launcher shows **Steam build help**, click it to see the detected build and how to get a supported version. For the December 14 rollback to Half Sword 0.6.1.5, open Half Sword's **Properties** in Steam, choose **Game Versions & Betas**, and select **in_development** for Half Sword 0.7.0.4. Wait for Steam to finish before opening the launcher again. Half Sword recommends separate saves for each game version.
+
+The launcher checks each mod package against the game build Steam actually installed. **Check for updates** can update the launcher even when no mod package is ready for the installed build.
+
 ## Ready up
 
 Guests click **Ready up** on the lobby overview. Its brass frame pulses until you are ready, then the button turns green. Click **Ready · Undo** to change your mind. **Match details** opens the full setup. The host can start once every guest is connected to the game session and ready. If someone is still joining or unready after 15 seconds, the host can click **Force start**.
