@@ -8,7 +8,9 @@ Steam relay connections require no port forwarding. The lobby rejects a differen
 
 ## Steam game versions
 
-If the launcher shows **Steam build help**, click it to see the detected build and how to get a supported version. For the December 14 rollback to Half Sword 0.6.1.5, open Half Sword's **Properties** in Steam, choose **Game Versions & Betas**, and select **in_development** for Half Sword 0.7.0.4. Wait for Steam to finish before opening the launcher again. Half Sword recommends separate saves for each game version.
+The default public branch of Half Sword 0.6.1.5 (Steam build 24185754) uses John Sword Coop v0.9.39. The optional Half Sword 0.7.0.4 branch (Steam build 26820056) uses John Sword Coop v0.9.38. The launcher selects the package for the game you have installed. Everyone in a lobby needs the same Steam build and the same John Sword Coop version.
+
+The Crypts modes and weapon weight setting require Half Sword 0.7. Half Sword recommends separate saves for each game version. If the launcher shows **Steam build help**, click it to see the detected build and recovery steps.
 
 The launcher checks each mod package against the game build Steam actually installed. **Check for updates** can update the launcher even when no mod package is ready for the installed build.
 
